@@ -1,0 +1,1 @@
+Welcome to the Software_testing_learning_from_scratch wiki!
